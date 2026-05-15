@@ -1,0 +1,63 @@
+*{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+}
+body{
+      display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: azure;
+}
+
+.card{
+    background-color: rgb(250, 246, 240);
+    border-color: black;
+    border-width: 4px;
+    margin-top: 200px;
+    border-radius: 10px;
+}
+.header{
+   
+    background-image: url(mountain.jfif);
+     width: 400px;
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.header img{
+     border-radius: 10px;
+    margin-top:130px;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;   
+}
+
+.middle{
+    text-align: center;
+    padding: 40px;
+    width: 400px;
+}
+h6{
+    font-weight: lighter;
+}
+
+.footer{
+  width: 400px;
+  text-align: center;
+  padding: 10px;
+
+}
+
+.figure{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.figure img{
+    margin: 5px;
+}
